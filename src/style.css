@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Sora:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Sora", sans-serif;
+  --font-sans: "Outfit", sans-serif;
+  
+  --color-primary-bg: #e6d5c3;
+  --color-secondary-bg: #c9b29b;
+  --color-dark-text: #2b2118;
+  --color-accent: #8b5e3c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #e6d5c3;
+  /* Faint, high-end catalog drafting grid backdrop */
+  background-image: radial-gradient(rgba(43, 33, 24, 0.04) 1px, transparent 1px);
+  background-size: 20px 20px;
+  color: #2b2118;
+  overflow-x: hidden;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #e6d5c3;
+}
+::-webkit-scrollbar-thumb {
+  background: #c9b29b;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5e3c;
+}
+
+/* Luxury active state transitions */
+.transition-luxury {
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* Subtle luxury card glows */
+.shadow-luxury {
+  box-shadow: 0 10px 30px -15px rgba(139, 94, 60, 0.1);
+}
+.shadow-luxury:hover {
+  box-shadow: 0 20px 40px -20px rgba(139, 94, 60, 0.2);
+}
